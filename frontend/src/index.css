@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/* =========================================================
+   CLIPS — Unique Light Neo-Brutalism Design System
+   ========================================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Light Canvas & Surfaces */
+  --bg-canvas:     #F4F4F0;
+  --bg-surface:    #FFFFFF;
+  --bg-card:       #FFFFFF;
+  --bg-elevated:   #EAEAEA;
+
+  /* Pop Neo-Brutalism Accents */
+  --yellow:        #FFE600;
+  --orange:        #FF5500;
+  --cyan:          #00F0FF;
+  --lime:          #00FF66;
+  --red:           #FF2244;
+  --amber:         #FFAA00;
+  --violet:        #8B5CF6;
+  --pink:          #FF007F;
+
+  /* Border & Stroke */
+  --border-color:  #000000;
+  --border-stark:  #000000;
+  --border:        3px solid #000000;
+
+  /* Offset Shadows */
+  --shadow-sm:     2px 2px 0 #000000;
+  --shadow:        4px 4px 0 #000000;
+  --shadow-lg:     6px 6px 0 #000000;
+  --shadow-yellow: 4px 4px 0 var(--yellow);
+  --shadow-cyan:   4px 4px 0 var(--cyan);
+
+  /* Typography */
+  --text-primary:  #000000;
+  --text-secondary:#222222;
+  --text-muted:    #555555;
+  --text-dim:      #888888;
+  --font:          'Space Grotesk', 'Inter', sans-serif;
+  --font-mono:     'JetBrains Mono', monospace;
+
+  /* Layout */
+  --sidebar-w:     248px;
+  --topbar-h:      52px;
+}
+
+html {
+  font-size: 14px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Scrollbar ──────────────────────────────────────────── */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-canvas); border-left: 2px solid #000; }
+::-webkit-scrollbar-thumb { background: #000000; }
+::-webkit-scrollbar-thumb:hover { background: var(--yellow); }
+
+/* ── Focus ──────────────────────────────────────────────── */
+*:focus-visible {
+  outline: 3px solid #000000;
+  outline-offset: 2px;
+}
+
+/* ── Selection ──────────────────────────────────────────── */
+::selection { background: var(--yellow); color: #000000; }
+
+/* ── Utility: Grid Pattern ──────────────────────────────── */
+.dot-grid {
+  background-image: radial-gradient(circle, #000000 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* ── Utility: Mono Font ─────────────────────────────────── */
+.mono { font-family: var(--font-mono); }
+
+/* ── Tactical Badge ─────────────────────────────────────── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 2px solid #000000;
+  box-shadow: var(--shadow-sm);
+  color: #000000;
+}
+
+.badge--yellow  { background: var(--yellow); }
+.badge--cyan    { background: var(--cyan); }
+.badge--lime    { background: var(--lime); }
+.badge--red     { background: var(--red); color: #FFFFFF; }
+.badge--amber   { background: var(--amber); }
+.badge--violet  { background: var(--violet); color: #FFFFFF; }
+.badge--gray    { background: var(--bg-elevated); border-color: #000000; }
+.badge--green   { background: var(--lime); }
+.badge--blue    { background: var(--cyan); }
+
+/* ── Tactical Button ────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border: 2px solid #000000;
+  box-shadow: var(--shadow);
+  transition: transform 80ms, box-shadow 80ms;
+  white-space: nowrap;
+  text-decoration: none;
+  background: var(--bg-surface);
+  color: #000000;
+  line-height: 1;
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #000000;
+}
+
+.btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn--primary   { background: var(--yellow); color: #000000; }
+.btn--approve   { background: var(--lime);   color: #000000; }
+.btn--reject    { background: var(--red);    color: #FFFFFF; }
+.btn--secondary { background: var(--bg-surface); color: #000000; border-color: #000000; }
+.btn--ghost     { background: transparent; border-color: #000000; box-shadow: var(--shadow-sm); }
+.btn--ghost:hover { background: var(--yellow); color: #000000; box-shadow: var(--shadow); }
+
+.btn--sm { padding: 6px 12px; font-size: 11px; }
+
+/* ── Tactical Input ─────────────────────────────────────── */
+.input {
+  background: var(--bg-surface);
+  border: 2px solid #000000;
+  box-shadow: var(--shadow-sm);
+  color: var(--text-primary);
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 14px;
+  outline: none;
+  width: 100%;
+}
+.input::placeholder { color: var(--text-muted); }
+.input:focus {
+  border-color: #000000;
+  box-shadow: 4px 4px 0 var(--cyan);
+}
+
+/* ── Status Dot ─────────────────────────────────────────── */
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #000000;
+  flex-shrink: 0;
+}
+.status-dot--green  { background: var(--lime); }
+.status-dot--amber  { background: var(--amber); }
+.status-dot--red    { background: var(--red); }
+.status-dot--blue   { background: var(--cyan); }
+.status-dot--violet { background: var(--violet); }
+.status-dot--yellow { background: var(--yellow); }
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+.status-dot--pulse { animation: blink 1.2s infinite; }
+
+/* ── Animations ─────────────────────────────────────────── */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { animation: spin 0.8s linear infinite; }

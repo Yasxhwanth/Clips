@@ -1,0 +1,28 @@
+﻿# Environment variables & secrets
+.env
+*.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+ENV/
+env/
+*.sqlite3
+*.db
+footageos.db
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.DS_Store
+
+# IDE / System
+.vscode/
+.idea/
+*.log

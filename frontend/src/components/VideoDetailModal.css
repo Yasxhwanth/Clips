@@ -1,0 +1,289 @@
+.vmodal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.vmodal-card {
+  background: var(--bg-card);
+  border: 3px solid #000000;
+  box-shadow: 8px 8px 0 #000000;
+  width: 100%;
+  max-width: 1080px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: fade-in 0.2s ease-out;
+}
+
+.vmodal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: var(--bg-surface);
+  border-bottom: 3px solid #000000;
+}
+
+.vmodal-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.vmodal-icon {
+  width: 40px;
+  height: 40px;
+  background: var(--yellow);
+  border: 2px solid #000000;
+  box-shadow: 2px 2px 0 #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000000;
+  flex-shrink: 0;
+}
+
+.vmodal-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.vmodal-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.vmodal-close {
+  flex-shrink: 0;
+}
+
+.vmodal-body {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.vmodal-main {
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-right: 3px solid #000000;
+}
+
+.vmodal-player-wrap {
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0 #000000;
+  background: #000000;
+  aspect-ratio: 16/9;
+  width: 100%;
+}
+
+.vmodal-iframe,
+.vmodal-video {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.vmodal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.vmodal-info-box {
+  background: var(--bg-surface);
+  border: 2px solid #000000;
+  box-shadow: 3px 3px 0 #000000;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vmodal-box-title {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--yellow);
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.vmodal-box-val {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.vmodal-box-sub {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.vmodal-index-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.vmodal-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vmodal-section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--cyan);
+  text-transform: uppercase;
+}
+
+.vmodal-transcript-list {
+  background: var(--bg-surface);
+  border: 2px solid #000000;
+  box-shadow: 3px 3px 0 #000000;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.vmodal-transcript-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--border-color);
+}
+.vmodal-transcript-row:last-child {
+  border-bottom: none;
+}
+
+.vmodal-t-stamp {
+  color: var(--yellow);
+  font-weight: 800;
+  flex-shrink: 0;
+  background: #000000;
+  padding: 2px 6px;
+  border: 1px solid #000000;
+}
+
+.vmodal-t-text {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Sidebar JSON view */
+.vmodal-sidebar {
+  padding: 20px;
+  background: var(--bg-surface);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vmodal-json {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--cyan);
+  background: #000000;
+  border: 2px solid #000000;
+  padding: 14px;
+  overflow-x: auto;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* No URL placeholder */
+.vmodal-no-url {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-surface);
+  text-align: center;
+  padding: 24px;
+}
+
+/* ── Timeline Scrubber ───────────────────────────────────── */
+.vmodal-timeline {
+  position: relative;
+  height: 48px;
+  margin: 8px 0 16px;
+  background: var(--bg-surface);
+  border: 2px solid #000;
+}
+
+.timeline-track {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--yellow);
+  transform: translateY(-50%);
+}
+
+.timeline-segment {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+.timeline-segment:hover .timeline-tick { background: var(--cyan); height: 32px; }
+.timeline-segment:hover .timeline-stamp { opacity: 1; color: var(--cyan); }
+
+.timeline-tick {
+  width: 3px;
+  height: 24px;
+  background: #000;
+  border: 1px solid var(--yellow);
+  margin-top: 4px;
+  transition: height 80ms, background 80ms;
+}
+
+.timeline-stamp {
+  font-size: 9px;
+  color: var(--text-dim);
+  margin-top: 2px;
+  opacity: 0.6;
+  white-space: nowrap;
+  transition: opacity 80ms, color 80ms;
+  user-select: none;
+}

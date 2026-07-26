@@ -1,0 +1,151 @@
+.analytics-page {
+  padding: 24px;
+  overflow-y: auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.analytics-loading {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.analytics-header { display: flex; flex-direction: column; gap: 6px; }
+.analytics-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 20px; font-weight: 800; text-transform: uppercase; letter-spacing: -0.02em;
+}
+.analytics-subtitle { font-size: 12px; color: var(--text-muted); }
+
+/* KPI Row */
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.kpi-card {
+  border: 3px solid #000;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: var(--shadow);
+  transition: transform 80ms;
+}
+.kpi-card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-lg); }
+
+.kpi-card--yellow { background: var(--yellow); color: #000; }
+.kpi-card--amber  { background: var(--amber);  color: #000; }
+.kpi-card--lime   { background: var(--lime);   color: #000; }
+.kpi-card--cyan   { background: var(--cyan);   color: #000; }
+
+.kpi-icon { opacity: 0.7; }
+.kpi-value { font-size: 28px; font-weight: 800; font-family: var(--font-mono); line-height: 1; }
+.kpi-label { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.75; }
+
+/* Grid */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  flex: 1;
+}
+
+.analytics-card {
+  background: var(--bg-card);
+  border: 3px solid #000;
+  box-shadow: var(--shadow);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 160px;
+}
+.analytics-card--wide { grid-column: 1 / -1; }
+
+.analytics-card-title {
+  display: flex; align-items: center; gap: 7px;
+  font-size: 11px; font-weight: 800; color: var(--cyan);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  border-bottom: 2px solid #000; padding-bottom: 8px;
+}
+
+/* Timeline chart */
+.timeline-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 80px;
+  flex: 1;
+}
+.timeline-bar-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 3px;
+  position: relative;
+}
+.timeline-bar {
+  width: 100%;
+  background: var(--yellow);
+  border: 1px solid #000;
+  min-height: 2px;
+  transition: height 0.3s ease;
+}
+.timeline-label {
+  font-size: 9px; font-family: var(--font-mono); color: var(--text-dim);
+  position: absolute; bottom: -16px;
+}
+
+/* Severity bars */
+.severity-bars { display: flex; flex-direction: column; gap: 10px; }
+.sev-bar-row { display: flex; align-items: center; gap: 10px; }
+.sev-bar-label { font-size: 10px; font-weight: 800; width: 60px; color: var(--text-secondary); text-transform: uppercase; }
+.sev-bar-track { flex: 1; height: 12px; background: var(--bg-surface); border: 2px solid #000; }
+.sev-bar-fill { height: 100%; transition: width 0.4s ease; }
+.sev-bar-count { font-size: 12px; font-weight: 800; font-family: var(--font-mono); width: 32px; text-align: right; }
+
+/* Status pills */
+.status-pills { display: flex; flex-direction: column; gap: 10px; }
+.status-pill {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px;
+  border: 2px solid #000;
+  box-shadow: var(--shadow-sm);
+}
+.status-pill--amber { background: var(--amber); color: #000; }
+.status-pill--lime  { background: var(--lime);  color: #000; }
+.status-pill--red   { background: var(--red);   color: #fff; }
+.status-pill-count  { font-size: 22px; font-weight: 800; font-family: var(--font-mono); margin-left: auto; }
+.status-pill-label  { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+
+/* Top lists */
+.top-list { display: flex; flex-direction: column; gap: 6px; }
+.top-list-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 0; border-bottom: 1px solid var(--border-color);
+}
+.top-list-row:last-child { border-bottom: none; }
+.top-rank { font-size: 11px; color: var(--text-dim); width: 24px; }
+.top-label { flex: 1; font-size: 12px; font-weight: 600; color: var(--text-primary); }
+
+/* Recent list */
+.recent-list { display: flex; flex-direction: column; gap: 6px; }
+.recent-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 0; border-bottom: 1px solid var(--border-color);
+}
+.recent-row:last-child { border-bottom: none; }
+.recent-query { flex: 1; font-size: 12px; color: var(--text-secondary); font-style: italic; }
+.recent-date { font-size: 10px; color: var(--text-dim); }
+
+.empty-hint { font-size: 12px; color: var(--text-dim); padding: 12px 0; }

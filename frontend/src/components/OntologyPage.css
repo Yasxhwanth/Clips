@@ -1,0 +1,124 @@
+.ontology-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 28px 32px;
+  height: 100%;
+  overflow: hidden;
+}
+
+.ontology-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  margin-bottom: 6px;
+}
+
+.ontology-subtitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  max-width: 600px;
+}
+
+.schema-card {
+  background: var(--bg-card);
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0 #000000;
+  padding: 18px 20px;
+}
+
+.schema-label {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--yellow);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.schema-code {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.6;
+  white-space: pre;
+  overflow-x: auto;
+  background: var(--bg-surface);
+  border: 2px solid #000000;
+  padding: 12px;
+}
+
+.ontology-table-wrap {
+  flex: 1;
+  overflow: auto;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0 #000000;
+  background: var(--bg-card);
+}
+
+.ontology-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.ontology-table th {
+  background: var(--yellow);
+  color: #000000;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 3px solid #000000;
+  border-right: 2px solid #000000;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+.ontology-table th:last-child {
+  border-right: none;
+}
+
+.ontology-table td {
+  padding: 12px 14px;
+  border-bottom: 2px solid #000000;
+  border-right: 2px solid #000000;
+  vertical-align: middle;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.ontology-table td:last-child {
+  border-right: none;
+}
+
+.ontology-table tr:hover td {
+  background: var(--bg-surface);
+}
+
+.ontology-table tr:last-child td {
+  border-bottom: none;
+}
+
+.ontology-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #000000;
+  background: var(--bg-card);
+  box-shadow: 6px 6px 0 #000000;
+  min-height: 220px;
+}
+
+.ontology-empty-inner {
+  text-align: center;
+  padding: 40px;
+}

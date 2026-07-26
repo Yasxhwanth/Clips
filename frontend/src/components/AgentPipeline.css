@@ -1,0 +1,166 @@
+.pipeline-wrap {
+  background: var(--bg-card);
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0 #000000;
+  padding: 16px 20px;
+  animation: fade-in 0.2s ease-out;
+}
+
+.pipeline-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.pipeline-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 900;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pipeline-icon { color: #000000; }
+
+.pipeline-state-badge {
+  background: var(--yellow);
+  border: 2px solid #000000;
+  padding: 2px 10px;
+  font-size: 11px;
+  color: #000000;
+  font-weight: 900;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 0 #000000;
+}
+
+.pipeline-spinner {
+  color: #000000;
+}
+
+.pipeline-steps {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  overflow-x: auto;
+  padding: 10px 4px;
+  scrollbar-width: thin;
+}
+
+.pipeline-step-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-shrink: 0;
+}
+
+.pipeline-step-label {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--text-muted);
+  white-space: nowrap;
+  margin-left: 8px;
+  margin-right: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: color 0.15s ease;
+}
+
+.pipeline-step-label.active {
+  color: #000000;
+  background: var(--yellow);
+  padding: 1px 6px;
+  border: 1.5px solid #000000;
+  font-weight: 900;
+}
+
+.pipeline-step-label.done {
+  color: #000000;
+  font-weight: 800;
+}
+
+.pipeline-node {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #000000;
+  transition: all 0.1s;
+  flex-shrink: 0;
+  box-shadow: 2px 2px 0 #000000;
+  font-weight: 900;
+}
+
+.pipeline-node--pending {
+  background: var(--bg-surface);
+  color: var(--text-muted);
+}
+
+.pipeline-node--active {
+  background: var(--yellow);
+  color: #000000;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.pipeline-node--done {
+  background: var(--lime);
+  color: #000000;
+}
+
+.pipeline-node--error {
+  background: var(--red);
+  color: #FFFFFF;
+}
+
+.pipeline-connector {
+  height: 3px;
+  width: 32px;
+  background: #000000;
+  flex-shrink: 0;
+}
+
+.pipeline-connector.filled {
+  background: #000000;
+}
+
+.pipeline-log {
+  margin-top: 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: #000000;
+  color: var(--lime);
+  border: 2px solid #000000;
+  box-shadow: 3px 3px 0 #000000;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.pipeline-log-line {
+  font-size: 11px;
+  font-weight: 700;
+  color: #00FF66;
+  line-height: 1.4;
+  word-break: break-word;
+}
+.pipeline-log-line::before {
+  content: '▶ ';
+  color: var(--yellow);
+}
+
+.pipeline-log-empty {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: var(--bg-surface);
+  border: 2px solid #000000;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
